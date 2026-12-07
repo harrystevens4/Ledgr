@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "stevens.server.toptab"
+    namespace = "stevens.server.ledgr"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -39,6 +39,7 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.room.common)
     implementation(libs.androidx.room.runtime)
+    implementation(libs.androidx.work.runtime)
     implementation(libs.material)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)

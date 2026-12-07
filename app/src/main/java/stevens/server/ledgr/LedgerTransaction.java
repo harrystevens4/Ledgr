@@ -1,4 +1,4 @@
-package stevens.server.toptab;
+package stevens.server.ledgr;
 
 import static androidx.room.ForeignKey.CASCADE;
 
@@ -16,6 +16,7 @@ public class LedgerTransaction {
     public int payee_id;
     public int payer_id;
     public int time;
+    public int value;
     public String reference;
     public boolean pending;
 }

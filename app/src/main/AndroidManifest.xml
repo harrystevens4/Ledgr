@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TopTab" >
     <activity
-        android:name="stevens.server.toptab.MainActivity"
+        android:name="stevens.server.ledgr.MainActivity"
         android:exported="true">
         <intent-filter>
             <action android:name="android.intent.action.MAIN" />

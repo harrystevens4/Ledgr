@@ -1,4 +1,4 @@
-package stevens.server.toptab;
+package stevens.server.ledgr;
 
 import androidx.room.Entity;
 import androidx.room.PrimaryKey;
