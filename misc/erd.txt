@@ -1,0 +1,11 @@
+
+  people                       transactions
++----------------+           +---------------------+
+|*person_id INT  |+||--------|*payee_id INT        |
+| name STRING    |           |*payer_id INT        |
+|                |           |*transaction_id INT  |
++----------------+           | time INT            |
+                             | amount INT          |
+                             | reference STRING    |
+                             | pending BOOL        |
+                             +---------------------+
