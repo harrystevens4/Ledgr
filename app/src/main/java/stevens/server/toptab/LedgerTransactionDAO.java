@@ -6,7 +6,7 @@ import androidx.room.Query;
 
 import java.util.List;
 
-@Dao
+@Dao()
 public interface LedgerTransactionDAO {
     @Query("SELECT * FROM transactions")
     public List<LedgerTransaction>getAllTransactions();
