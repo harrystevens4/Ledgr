@@ -4,7 +4,7 @@ import androidx.room.Entity;
 import androidx.room.PrimaryKey;
 
 @Entity(tableName = "people")
-public class LedgerPeople {
+public class LedgerPerson {
     @PrimaryKey(autoGenerate = true) public int person_id;
     public String name;
 }
