@@ -8,6 +8,20 @@
     android:theme="@style/Theme.Material3.DynamicColors.DayNight.NoActionBar"
     android:layout_marginHorizontal="20dp"
     android:layout_height="match_parent">
+    <com.google.android.material.button.MaterialButtonGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="wrap_content"
+            android:text="add person"
+            android:id="@+id/addPersonButton"
+            android:layout_height="wrap_content"/>
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="wrap_content"
+            android:text="add transaction"
+            android:id="@+id/addTransactionButton"
+            android:layout_height="wrap_content"/>
+    </com.google.android.material.button.MaterialButtonGroup>
 
     <com.google.android.material.chip.ChipGroup
         android:layout_width="match_parent"
