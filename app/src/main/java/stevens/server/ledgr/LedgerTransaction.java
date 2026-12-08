@@ -13,10 +13,10 @@ import androidx.room.PrimaryKey;
 })
 public class LedgerTransaction {
     @PrimaryKey(autoGenerate = true) public int transaction_id;
-    public int payee_id;
-    public int payer_id;
-    public int time;
-    public int value;
+    public long payee_id;
+    public long payer_id;
+    public long time;
+    public long value;
     public String reference;
     public boolean pending;
 }
