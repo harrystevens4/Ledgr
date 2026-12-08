@@ -5,6 +5,6 @@ import androidx.room.PrimaryKey;
 
 @Entity(tableName = "people")
 public class LedgerPerson {
-    @PrimaryKey(autoGenerate = true) public int person_id;
+    @PrimaryKey(autoGenerate = true) public long person_id;
     public String name;
 }

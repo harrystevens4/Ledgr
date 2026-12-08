@@ -9,6 +9,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
+import android.widget.CheckBox;
 import android.widget.ListView;
 import android.widget.Spinner;
 import android.widget.TextView;
@@ -144,7 +145,15 @@ public class MainActivity extends Activity {
                     listItemLayout = getLayoutInflater().inflate(R.layout.main_activity_ledger_list_view_item,parent,false);
                 }
                 TextView payeeTextView = listItemLayout.findViewById(R.id.ledgerListViewPayee);
+                TextView payerTextView = listItemLayout.findViewById(R.id.ledgerListViewPayer);
+                CheckBox pendingCheckbox = listItemLayout.findViewById(R.id.ledgerListViewPending);
+                TextView amountTextView = listItemLayout.findViewById(R.id.ledgerListViewAmount);
+                TextView refTextView = listItemLayout.findViewById(R.id.ledgerListViewRef);
                 payeeTextView.setText(transactionInfo.payeeName);
+                payerTextView.setText(transactionInfo.payerName);
+                pendingCheckbox.setChecked(transactionInfo.pending);
+                amountTextView.setText("£"+(double)transactionInfo.amount/100d);
+                refTextView.setText(transactionInfo.ref);
                 return listItemLayout;
             }
         };
@@ -155,6 +164,7 @@ public class MainActivity extends Activity {
 class LedgerTransactionInfo {
     public String payeeName;
     public String payerName;
-    public int amount;
+    public long amount;
     public String ref;
+    public boolean pending;
 }

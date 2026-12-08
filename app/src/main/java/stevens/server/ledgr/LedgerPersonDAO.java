@@ -12,4 +12,6 @@ public interface LedgerPersonDAO {
     public List<LedgerPerson> getAllPeople();
     @Insert
     public void insertPerson(LedgerPerson p);
+    @Query("SELECT * FROM people WHERE person_id = :personId")
+    public LedgerPerson getPersonById(long personId);
 }
